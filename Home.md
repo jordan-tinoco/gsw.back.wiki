@@ -2,7 +2,11 @@
 
 # Domain
 
-# Architecture 
+# Architecture
+
+![architecture-diagram](https://github.com/Kenny-Tinoco/galy-studio-web-system.back/tree/develop/docs/images/architecture.png)
+
+![a](https://github.com/Kenny-Tinoco/galy-studio-web-system.back/tree/develop/docs/home.md)
 
 # Release 
 
