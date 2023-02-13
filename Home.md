@@ -36,7 +36,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 ![GSWS.Back architecture](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.back/develop/docs/images/architecture.png)
 
-### Resposabilidades
+### Responsibilities
 
 **ApiController**
 * Defines the address of the resource
