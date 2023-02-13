@@ -26,7 +26,7 @@ gsws$ make
 
 # Architecture
 
-![](./images/architecture.png)
+![](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.back/develop/docs/images/architecture.png)
 
 ### Resposabilidades
 
