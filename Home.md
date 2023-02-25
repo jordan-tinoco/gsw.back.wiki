@@ -4,23 +4,23 @@
 
 1. Install git and docker. Optionally install the PhpStorm IDE.
 2. Clone the repository on your computer, **mediante consola**:
-```sh
+```text
 $ git clone https://github.com/Kenny-Tinoco/galy-studio-web-system.back.git gsws
 $ cd gsws
 ```
 3. Create and initialize containers:
-```sh
-gsws$ make build 
-gsws$ make init
+```text
+make build 
+make init
 ```
 4. Create migrations:
-```sh
-gsws$ make migrations
+```text
+make migrations
 ```
 
 To view the *make* help, run the following command:
-```sh
-gsws$ make
+```text
+make
 ```
 
 
@@ -33,6 +33,8 @@ Computer system developed for the Galy Studio makeup studio.
 # Domain
 
 # Architecture
+
+[Design view](../Design-View.md)
 
 ![GSWS.Back architecture](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.back/develop/docs/images/Architecture.png)
 
@@ -63,7 +65,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 # Release
 
-- [v1. release](./v1.-release.md)
+- [v1. release](../v1.-Release.md)
 
 # Workflow
 
