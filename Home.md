@@ -34,7 +34,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 # Architecture
 
-[Design view](../wiki/Design-View.md)
+[Design view](./Design-View)
 
 ![GSWS.Back architecture](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.back/develop/docs/images/Architecture.png)
 
