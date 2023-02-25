@@ -3,7 +3,7 @@
 ## Install
 
 1. Install git and docker. Optionally install the PhpStorm IDE.
-2. Clone the repository on your computer, **mediante consola**:
+2. Clone the repository on your computer, **via console**:
 ```text
 git clone https://github.com/Kenny-Tinoco/galy-studio-web-system.back.git gsws
 cd gsws
