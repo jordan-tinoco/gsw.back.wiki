@@ -34,7 +34,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 # Architecture
 
-[Design view](../Design-View.md)
+[Design view](./Design-View.md)
 
 ![GSWS.Back architecture](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.back/develop/docs/images/Architecture.png)
 
@@ -65,7 +65,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 # Release
 
-- [v1. release](../v1.-Release.md)
+- [v1. release](./v1.-Release.md)
 
 # Workflow
 
