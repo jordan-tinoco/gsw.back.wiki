@@ -5,8 +5,8 @@
 1. Install git and docker. Optionally install the PhpStorm IDE.
 2. Clone the repository on your computer, **mediante consola**:
 ```text
-$ git clone https://github.com/Kenny-Tinoco/galy-studio-web-system.back.git gsws
-$ cd gsws
+git clone https://github.com/Kenny-Tinoco/galy-studio-web-system.back.git gsws
+cd gsws
 ```
 3. Create and initialize containers:
 ```text
