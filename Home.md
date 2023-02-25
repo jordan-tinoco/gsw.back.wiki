@@ -65,7 +65,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 # Release
 
-- [v1. release](./v1.-Release.md)
+- [v1. release](./v1.-Release)
 
 # Workflow
 
