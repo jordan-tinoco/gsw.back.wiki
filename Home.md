@@ -36,7 +36,7 @@ Computer system developed for the Galy Studio makeup studio.
 
 [Design view](./Design-View)
 
-![GSWS.Back architecture](../tree/develop/docs/images/architecture.png)
+![GSWS.Back architecture](../blob/tree/develop/docs/images/architecture.png)
 
 ### Responsibilities
 
