@@ -2,10 +2,14 @@
 
 ### Class Analysis
 
-- Create account class analysis - Controller
+- **Create Account** analysis classes - Controller
 
 ![](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.doc/master/Out/CreateAccountController.ClassAnalysis.png)
 
-- Order products class analysis - Controller
+- **Sell Products** analysis classes - Controller
+
+![](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.doc/master/Out/SaleController.AnalysisClasses.png)
+
+- **Order Products** analysis classes - Controller
 
 ![](https://raw.githubusercontent.com/Kenny-Tinoco/galy-studio-web-system.doc/master/Out/OrderProductsController.ClassAnalysis.png)
